@@ -1,0 +1,11 @@
+{
+  "version": "1.5.6",
+  "notes": "- Update notifications inside the app\n- Flown arrays: splay +15 to -15",
+  "publishedAt": "2026-12-08T12:37:26.183Z",
+  "windows": {
+    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.6.exe",
+    "filename": "AtomikIntegral-Setup-v1.5.6.exe",
+    "sha256": "e86d886e3045bf390313a0b95d8dc2269551cc91fabaf59be4a1c92a0b1a235b",
+    "size": 23307767
+  }
+}
