@@ -1,11 +1,11 @@
 {
-  "version": "1.5.9",
-  "notes": "XN82 true phase, so several XN82s combine correctly; Top View keeps its place when the sidebar or Top View is collapsed",
-  "publishedAt": "2026-12-18T12:46:50.293Z",
+  "version": "1.5.10",
+  "notes": "Views keep their zoom and place when panes fold; Elevation follows the rig; menu, dB label and dialog fixes",
+  "publishedAt": "2026-12-18T13:04:23.102Z",
   "windows": {
-    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.9.exe",
-    "filename": "AtomikIntegral-Setup-v1.5.9.exe",
-    "sha256": "e7536abcc5a36e4919e9136443b764884b563eb16a586e4faef865dc882d7d99",
-    "size": 21619668
+    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.10.exe",
+    "filename": "AtomikIntegral-Setup-v1.5.10.exe",
+    "sha256": "2d65e278790901fcec927bf4954ffe4d6e90003201ed47c06208ee993f184045",
+    "size": 21682177
   }
 }
