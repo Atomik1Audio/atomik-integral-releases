@@ -1,11 +1,11 @@
 {
-  "version": "1.5.10",
-  "notes": "Views keep their zoom and place when panes fold; Elevation follows the rig; menu, dB label and dialog fixes",
-  "publishedAt": "2026-12-18T13:04:23.102Z",
+  "version": "1.5.11",
+  "notes": "Flown splay clamped to the bracket +/-15 degree lever table; flown-array tests updated",
+  "publishedAt": "2026-12-19T06:44:34.234Z",
   "windows": {
-    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.10.exe",
-    "filename": "AtomikIntegral-Setup-v1.5.10.exe",
-    "sha256": "2d65e278790901fcec927bf4954ffe4d6e90003201ed47c06208ee993f184045",
-    "size": 21682177
+    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.11.exe",
+    "filename": "AtomikIntegral-Setup-v1.5.11.exe",
+    "sha256": "fa107cb5023f3ed4a431b21194e00b19b035718097f8e641889bb687bf62263b",
+    "size": 21625105
   }
 }
