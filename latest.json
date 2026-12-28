@@ -1,11 +1,11 @@
 {
-  "version": "1.5.11",
-  "notes": "Flown splay clamped to the bracket +/-15 degree lever table; flown-array tests updated",
-  "publishedAt": "2026-12-19T06:44:34.234Z",
+  "version": "1.5.12",
+  "notes": "New Q212P data across 31 frequency bands, speaker name abbreviations, softer speaker rays, and improved updates and installation. Double-click .atmk projects to open them.",
+  "publishedAt": "2026-12-28T10:36:46.600Z",
   "windows": {
-    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.11.exe",
-    "filename": "AtomikIntegral-Setup-v1.5.11.exe",
-    "sha256": "fa107cb5023f3ed4a431b21194e00b19b035718097f8e641889bb687bf62263b",
-    "size": 21625105
+    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.12.exe",
+    "filename": "AtomikIntegral-Setup-v1.5.12.exe",
+    "sha256": "da4f3cb92a8ed1696eb3c8e464a70af33d57061a0113fdb50ceaa3c7fb0f35cb",
+    "size": 18040107
   }
 }
