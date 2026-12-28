@@ -1,11 +1,11 @@
 {
-  "version": "1.5.12",
-  "notes": "New Q212P data across 31 frequency bands, speaker name abbreviations, softer speaker rays, and improved updates and installation. Double-click .atmk projects to open them.",
-  "publishedAt": "2026-12-28T10:36:46.600Z",
+  "version": "1.5.13",
+  "notes": "Speaker model lists now offer only Q21S and Q212P, and the model selectors no longer show dropdown arrows.",
+  "publishedAt": "2026-12-28T12:11:05.219Z",
   "windows": {
-    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.12.exe",
-    "filename": "AtomikIntegral-Setup-v1.5.12.exe",
-    "sha256": "da4f3cb92a8ed1696eb3c8e464a70af33d57061a0113fdb50ceaa3c7fb0f35cb",
-    "size": 18040107
+    "url": "https://raw.githubusercontent.com/Atomik1Audio/atomik-integral-releases/main/AtomikIntegral-Setup-v1.5.13.exe",
+    "filename": "AtomikIntegral-Setup-v1.5.13.exe",
+    "sha256": "309111023038bcf0857a9c2ec0ae4587ef859c59bad71bb5cde789e65c0e545f",
+    "size": 18024594
   }
 }
